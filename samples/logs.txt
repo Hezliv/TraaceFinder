@@ -1,0 +1,17 @@
+2024-03-15 02:14:08 | INFO  | 192.168.1.45  | /login        | success
+2024-03-15 02:14:33 | WARN  | 203.0.113.42  | /login        | failed
+2024-03-15 02:14:35 | WARN  | 203.0.113.42  | /login        | failed
+2024-03-15 02:14:38 | WARN  | 203.0.113.42  | /login        | failed
+2024-03-15 02:15:02 | INFO  | 203.0.113.42  | /login        | success
+2024-03-15 02:15:14 | INFO  | 203.0.113.42  | /admin/users  | accessed
+2024-03-15 02:15:47 | INFO  | 203.0.113.42  | /admin/keys   | accessed
+2024-03-15 02:16:02 | ALERT | 203.0.113.42  | /etc/passwd   | read
+2024-03-15 02:16:30 | ERROR | 198.51.100.7  | /upload       | crashed
+2024-03-15 02:16:45 | INFO  | 198.51.100.7  | /home         | accessed
+2024-03-15 02:17:00 | WARN | 203.0.113.42 | /login
+2024-03-15 02:17:14 / INFO / 192.168.1.45 / /home / accessed
+
+not-a-timestamp | INFO | 192.168.1.45 | /home | accessed
+2024-03-15 03:42:11 | CRIT  | 203.0.113.42 | /admin | escalated
+2024-03-15 04:01:33 | DEBUG | 192.168.1.20 | /test  | ???
+2024-03-15 04:05:00 | info  | 192.168.1.45 | /home  | accessed

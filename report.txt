@@ -1,0 +1,30 @@
+=== Log Analysis Report ===
+Generated: 2026-11-15 18:09:01
+
+--- Activity Summary ---
+INFO: 5
+WARN: 3
+ERROR: 1
+ALERT: 1
+
+--- Flagged Entries ---
+2024-03-15 02:16:02 | ALERT | 203.0.113.42  | /etc/passwd   | read
+2024-03-15 02:16:30 | ERROR | 198.51.100.7  | /upload       | crashed
+2024-03-15 02:14:33 | WARN  | 203.0.113.42  | /login        | failed
+2024-03-15 02:14:35 | WARN  | 203.0.113.42  | /login        | failed
+2024-03-15 02:14:38 | WARN  | 203.0.113.42  | /login        | failed
+
+--- Suspicious Activity by IP ---
+203.0.113.42: 8 entries
+198.51.100.7: 2 entries
+
+--- Unknown Patterns ---
+Line 15: 2024-03-15 03:42:11 | CRIT  | 203.0.113.42 | /admin | escalated
+Line 16: 2024-03-15 04:01:33 | DEBUG | 192.168.1.20 | /test  | ???
+Line 17: 2024-03-15 04:05:00 | info  | 192.168.1.45 | /home  | accessed
+
+--- Malformed Lines ---
+Line 11: 2024-03-15 02:17:00 | WARN | 203.0.113.42 | /login
+Line 12: 2024-03-15 02:17:14 / INFO / 192.168.1.45 / /home / accessed
+Line 13: 
+Line 14: not-a-timestamp | INFO | 192.168.1.45 | /home | accessed

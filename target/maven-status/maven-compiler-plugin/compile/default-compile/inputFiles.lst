@@ -1,0 +1,16 @@
+D:\DesktopItems\TraceFinder\trace-finder\src\main\java\tracefinder\Main.java
+D:\DesktopItems\TraceFinder\trace-finder\src\main\java\tracefinder\model\Findings.java
+D:\DesktopItems\TraceFinder\trace-finder\src\main\java\tracefinder\model\IpCount.java
+D:\DesktopItems\TraceFinder\trace-finder\src\main\java\tracefinder\model\LogEntry.java
+D:\DesktopItems\TraceFinder\trace-finder\src\main\java\tracefinder\model\MalformedLine.java
+D:\DesktopItems\TraceFinder\trace-finder\src\main\java\tracefinder\model\ParseResult.java
+D:\DesktopItems\TraceFinder\trace-finder\src\main\java\tracefinder\model\Rulebook.java
+D:\DesktopItems\TraceFinder\trace-finder\src\main\java\tracefinder\model\UnknownPattern.java
+D:\DesktopItems\TraceFinder\trace-finder\src\main\java\tracefinder\processing\Analyzer.java
+D:\DesktopItems\TraceFinder\trace-finder\src\main\java\tracefinder\reading\FileLines.java
+D:\DesktopItems\TraceFinder\trace-finder\src\main\java\tracefinder\reading\LogParser.java
+D:\DesktopItems\TraceFinder\trace-finder\src\main\java\tracefinder\reading\LogReader.java
+D:\DesktopItems\TraceFinder\trace-finder\src\main\java\tracefinder\reading\RulebookReader.java
+D:\DesktopItems\TraceFinder\trace-finder\src\main\java\tracefinder\TraceFinderException.java
+D:\DesktopItems\TraceFinder\trace-finder\src\main\java\tracefinder\writing\ReportFormatter.java
+D:\DesktopItems\TraceFinder\trace-finder\src\main\java\tracefinder\writing\ReportWriter.java
